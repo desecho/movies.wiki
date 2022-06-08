@@ -1,5 +1,5 @@
 ### Main workflow times 
-* Update movie date takes ~33m
+* Update movie data takes ~33m
 * Deployment takes ~ 4m
 * Update IMDb Ratings takes ~ 5m
 
