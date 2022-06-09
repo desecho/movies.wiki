@@ -1,7 +1,7 @@
-### Workflows that take more than 1 min to run
+### Workflows that take more than 1 minute to run
 
-| Workflow            | Time |
-| ------------------- | ---- |
-| Deployment          | 4m   |
-| Update IMDb Ratings | 5m   |
-| Update Movie Data   | 33m  |
+| Workflow            | Time   |
+| ------------------- | ------ |
+| Deployment          | 4 min  |
+| Update IMDb Ratings | 5 min  |
+| Update Movie Data   | 33 min |
