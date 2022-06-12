@@ -4,4 +4,5 @@
 | ------------------- | ------ |
 | Deployment          | 4 min  |
 | Update IMDb Ratings | 5 min  |
+| Update Watch Data   | 8 min  |
 | Update Movie Data   | 25 min |
