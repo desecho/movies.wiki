@@ -25,3 +25,20 @@ cat oas.json | jq '.paths."/movie/{movie_id}/watch/providers".get.responses."200
 ```bash
 cat oas.json | jq '.paths."/discover/movie".get.parameters[] | select(.name == "with_watch_monetization_types").enum' 
 ```
+
+#### Get a list keys for person combined credits - cast
+
+https://developers.themoviedb.org/3/people/get-person-combined-credits
+
+```bash
+cat oas.json | jq '.paths."/person/{person_id}/combined_credits".get.responses."200".schema.properties.cast.items.properties | keys'
+```
+
+#### Get a list keys for person combined credits - crew
+
+https://developers.themoviedb.org/3/people/get-person-combined-credits
+
+```bash
+cat oas.json | jq '.paths."/person/{person_id}/combined_credits".get.responses."200".schema.properties.crew.items.properties | keys'
+```
+
