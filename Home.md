@@ -41,4 +41,8 @@ https://developers.themoviedb.org/3/people/get-person-combined-credits
 ```bash
 cat oas.json | jq '.paths."/person/{person_id}/combined_credits".get.responses."200".schema.properties.crew.items.properties | keys'
 ```
+#### Get a list keys for movie response
 
+```bash
+cat oas.json | jq '.paths."/movie/{movie_id}".get.responses."200".schema.properties | keys'
+```
