@@ -1,6 +1,6 @@
 ### Commands to create a DB user
 ```sql
-CREATE USER 'movies'@'movies' IDENTIFIED BY 'password';
-GRANT ALL ON `movies`.`*` to 'movies'@'movies';
+CREATE USER 'movies'@'10.%' IDENTIFIED BY 'password';
+GRANT ALL ON `movies`.`*` to 'movies'@'10.%';
 FLUSH PRIVILEGES;
 ```
