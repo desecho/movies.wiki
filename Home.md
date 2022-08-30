@@ -7,6 +7,6 @@
 | Update Watch Data   | 8 min  |
 | Update Movie Data   | 25 min |
 
-### Links
+### Other potential APIs to use 
 
-https://libraries.io/github/desecho/movies
+https://thetvdb.com/
