@@ -13,3 +13,4 @@ The following functionality has been removed from v2:
 
 Temporarily removed:
 * People list
+* Profile pages
