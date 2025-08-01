@@ -10,7 +10,6 @@ The following functionality has been removed from v2:
     * delete account option
 * Feed
 * Login with VK
-
-Temporarily removed:
 * People list
 * Profile pages
+* Watch counter
