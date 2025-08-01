@@ -12,4 +12,4 @@ The following functionality has been removed from v2:
 * Login with VK
 * People list
 * Profile pages
-* Watch counter
+* Records counter
