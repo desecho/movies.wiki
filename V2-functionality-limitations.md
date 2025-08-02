@@ -10,5 +10,4 @@ The following functionality has been removed from v2:
     * delete account option
 * Feed
 * Login with VK
-* People list
-* Profile pages 
+* Ability to add movies from profile pages for logged in users
