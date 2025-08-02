@@ -11,5 +11,4 @@ The following functionality has been removed from v2:
 * Feed
 * Login with VK
 * People list
-* Profile pages
-* Records counter
+* Profile pages 
