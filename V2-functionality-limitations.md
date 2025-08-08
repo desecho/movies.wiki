@@ -1,12 +1,7 @@
-The following functionality has been removed from v2:
+The following functionality has been removed from v2 but might be good to add it back:
 * User preferences
-    * avatar
     * language
-    * username
-    * first name
-    * last name
-    * country
+    * change username 
     * timezone
     * delete account option
 * Feed
-* Login with VK
